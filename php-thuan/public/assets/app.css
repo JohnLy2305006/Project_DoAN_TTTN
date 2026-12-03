@@ -1,0 +1,298 @@
+:root {
+    --edutech-primary: #DC2626;
+    --edutech-primary-hover: #B91C1C;
+    --edutech-primary-soft: #FEF2F2;
+    --edutech-primary-border: #FECACA;
+    --edutech-bg: #F8FAFC;
+    --edutech-surface: #FFFFFF;
+    --edutech-border: #E2E8F0;
+    --edutech-text: #0F172A;
+    --edutech-muted: #64748B;
+    --edutech-success: #16A34A;
+    --edutech-warning: #D97706;
+    --edutech-danger: #DC2626;
+    --edutech-sidebar-width: 268px;
+
+    --bs-primary: #DC2626;
+    --bs-primary-rgb: 220, 38, 38;
+    --bs-link-color: #DC2626;
+    --bs-link-hover-color: #B91C1C;
+    --bs-link-color-rgb: 220, 38, 38;
+    --bs-link-hover-color-rgb: 185, 28, 28;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background-color: var(--edutech-bg);
+    color: var(--edutech-text);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.edutech-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.edutech-sidebar {
+    width: var(--edutech-sidebar-width);
+    background-color: var(--edutech-surface);
+    color: var(--edutech-text);
+    border-top: 3px solid var(--edutech-primary);
+    border-right: 1px solid var(--edutech-border);
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    z-index: 1040;
+    transition: transform 0.25s ease;
+}
+
+.edutech-sidebar-brand {
+    padding: 1rem 1.25rem;
+    border-bottom: 1px solid var(--edutech-border);
+}
+
+.edutech-sidebar-nav {
+    flex: 1;
+    overflow-y: auto;
+    padding: 0.875rem 0.75rem;
+}
+
+.edutech-nav-section {
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #94A3B8;
+    padding: 0.75rem 0.75rem 0.35rem;
+}
+
+.edutech-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.6rem 0.875rem;
+    border-radius: 0.5rem;
+    color: #334155;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.875rem;
+    transition: background-color 0.15s ease, color 0.15s ease;
+    margin-bottom: 0.2rem;
+}
+
+.edutech-nav-link:hover {
+    background-color: var(--edutech-primary-soft);
+    color: var(--edutech-primary);
+}
+
+.edutech-nav-link.active {
+    background-color: var(--edutech-primary);
+    color: #FFFFFF;
+    font-weight: 600;
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.25);
+}
+
+.edutech-main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.edutech-topbar {
+    background-color: var(--edutech-surface);
+    border-top: 3px solid var(--edutech-primary);
+    border-bottom: 1px solid var(--edutech-border);
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.edutech-content {
+    flex: 1;
+    padding: 1.5rem;
+}
+
+.edutech-footer {
+    background-color: var(--edutech-surface);
+    border-top: 1px solid var(--edutech-border);
+    padding: 0.875rem 1.5rem;
+    color: var(--edutech-muted);
+    font-size: 0.8125rem;
+}
+
+.saas-card {
+    background-color: var(--edutech-surface);
+    border: 1px solid var(--edutech-border);
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.saas-stat-card {
+    background-color: var(--edutech-surface);
+    border: 1px solid var(--edutech-border);
+    border-radius: 0.75rem;
+    padding: 1.25rem;
+    height: 100%;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.saas-stat-card:hover {
+    transform: translateY(-2px);
+    border-color: var(--edutech-primary-border);
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.08);
+}
+
+.saas-stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 0.625rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.table-saas {
+    margin-bottom: 0;
+}
+
+.table-saas thead th {
+    background-color: #FFF5F5;
+    color: #7F1D1D;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border-bottom: 1px solid var(--edutech-primary-border);
+    padding: 0.8rem 1rem;
+    white-space: nowrap;
+}
+
+.table-saas tbody td {
+    padding: 0.85rem 1rem;
+    vertical-align: middle;
+    border-color: #F1F5F9;
+}
+
+/* Ghi đè màu chủ đạo Đỏ - Trắng cho Bootstrap */
+.btn-primary {
+    --bs-btn-color: #FFFFFF;
+    --bs-btn-bg: var(--edutech-primary);
+    --bs-btn-border-color: var(--edutech-primary);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: var(--edutech-primary-hover);
+    --bs-btn-hover-border-color: var(--edutech-primary-hover);
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-active-bg: #991B1B;
+    --bs-btn-active-border-color: #991B1B;
+    --bs-btn-disabled-bg: #EF4444;
+    --bs-btn-disabled-border-color: #EF4444;
+    background-color: var(--edutech-primary);
+    border-color: var(--edutech-primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: var(--edutech-primary-hover);
+    border-color: var(--edutech-primary-hover);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--edutech-primary);
+    --bs-btn-border-color: var(--edutech-primary);
+    --bs-btn-hover-color: #FFFFFF;
+    --bs-btn-hover-bg: var(--edutech-primary);
+    --bs-btn-hover-border-color: var(--edutech-primary);
+    --bs-btn-active-color: #FFFFFF;
+    --bs-btn-active-bg: var(--edutech-primary-hover);
+    --bs-btn-active-border-color: var(--edutech-primary-hover);
+}
+
+.page-link {
+    color: var(--edutech-primary);
+}
+
+.page-link:hover {
+    color: var(--edutech-primary-hover);
+    background-color: var(--edutech-primary-soft);
+}
+
+.page-item.active .page-link {
+    background-color: var(--edutech-primary);
+    border-color: var(--edutech-primary);
+    color: #FFFFFF;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #FCA5A5;
+    box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.16);
+}
+
+.form-check-input:checked {
+    background-color: var(--edutech-primary);
+    border-color: var(--edutech-primary);
+}
+
+.form-check-input:focus {
+    border-color: #FCA5A5;
+    box-shadow: 0 0 0 0.2rem rgba(220, 38, 38, 0.16);
+}
+
+#edutechFormModal .modal-content {
+    border-radius: 0.875rem;
+}
+
+#edutechFormModalBody .saas-card {
+    border: none;
+    box-shadow: none;
+    padding: 0 !important;
+    max-width: 100% !important;
+    background: transparent;
+}
+
+@media (min-width: 992px) {
+    .edutech-form-modal-dialog {
+        max-width: 840px;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .edutech-sidebar {
+        position: fixed;
+        left: 0;
+        top: 0;
+        transform: translateX(-100%);
+    }
+
+    .edutech-sidebar.show {
+        transform: translateX(0);
+    }
+
+    .edutech-sidebar-backdrop {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(15, 23, 42, 0.5);
+        z-index: 1035;
+    }
+
+    .edutech-sidebar-backdrop.show {
+        display: block;
+    }
+}
